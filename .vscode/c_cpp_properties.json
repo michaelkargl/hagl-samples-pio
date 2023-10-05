@@ -1,0 +1,38 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/kami/workspace/hello-space/libgd-canvas/include",
+                "/home/kami/workspace/hello-space/libgd-canvas/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/mathlib",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/kami/workspace/hello-space/libgd-canvas/include",
+                    "/home/kami/workspace/hello-space/libgd-canvas/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/mathlib",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60111",
+                ""
+            ],
+            "compilerPath": "/usr/bin/gcc",
+            "compilerArgs": [
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}

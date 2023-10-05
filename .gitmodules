@@ -1,0 +1,3 @@
+[submodule "lib/libgd-lib/submodule/libgd"]
+	path = lib/libgd-lib/submodule/libgd
+	url = https://github.com/libgd/libgd.git

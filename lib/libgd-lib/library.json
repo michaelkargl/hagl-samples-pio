@@ -1,0 +1,14 @@
+{
+  "name": "libgd-lib",
+  "version": "0.0.1",
+  "build": {
+    "flags": [
+      "-lgd",
+      "-lz",
+      "-lm"
+    ],
+    "srcDir": "./submodule/libgd/src",
+    "includeDir": "./submodule/libgd/src",
+    "srcFilter": "+<*/*.c> +<*/*.h>"
+  }
+}
