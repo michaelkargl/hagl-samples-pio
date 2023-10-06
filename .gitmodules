@@ -1,3 +1,6 @@
 [submodule "lib/libgd-lib/submodule/libgd"]
 	path = lib/libgd-lib/submodule/libgd
 	url = https://github.com/libgd/libgd.git
+[submodule "lib/hagl-lib/hagl-submodule"]
+	path = lib/hagl-lib/hagl-submodule
+	url = https://github.com/tuupola/hagl.git

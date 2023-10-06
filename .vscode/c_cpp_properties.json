@@ -10,8 +10,11 @@
             "includePath": [
                 "/home/kami/workspace/hello-space/libgd-canvas/include",
                 "/home/kami/workspace/hello-space/libgd-canvas/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/include",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/src",
                 "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/mathlib",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/include",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/src",
                 ""
             ],
             "browse": {
@@ -19,13 +22,18 @@
                 "path": [
                     "/home/kami/workspace/hello-space/libgd-canvas/include",
                     "/home/kami/workspace/hello-space/libgd-canvas/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/include",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/src",
                     "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/mathlib",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/include",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/src",
                     ""
                 ]
             },
             "defines": [
                 "PLATFORMIO=60111",
+                "DISPLAY_WIDTH=1920",
+                "DISPLAY_HEIGHT=1200",
                 ""
             ],
             "compilerPath": "/usr/bin/gcc",

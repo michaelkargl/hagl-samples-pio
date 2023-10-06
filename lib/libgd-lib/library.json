@@ -1,6 +1,7 @@
 {
-  "name": "libgd-lib",
+  "name": "libgd_lib",
   "version": "0.0.1",
+  "platforms": [ "native" ],
   "build": {
     "flags": [
       "-lgd",

@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "hagl.h": "c",
+        "stdio.h": "c",
+        "hagl_hal.h": "c",
+        "color_util.h": "c",
+        "hagl_extensions.h": "c",
+        "cstdlib": "c",
+        "algorithm": "c",
+        "stdlib.h": "c",
+        "font5x7.h": "c",
+        "font6x9.h": "c"
+    }
+}

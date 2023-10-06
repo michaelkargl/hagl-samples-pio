@@ -1,0 +1,11 @@
+{
+   "name": "libgd_hagl_hal",
+   "version": "0.0.1",
+   "build": {
+      "srcDir": "./src",
+      "includeDir": "./include"
+   },
+   "dependencies": {
+      "libgd_lib": "*"
+   }
+}
