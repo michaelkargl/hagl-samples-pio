@@ -10,11 +10,15 @@ This program will render canvas drawings into files on disk.
 ## Usage
 
 ```powershell
-pwsh ./run_native.ps1
+pwsh ./run.ps1 -Environment native-softraster
+pwsh ./run.ps1 -Environment native-libgd
 ```
 
-This creates a file called `hagl.bmp` into the project root directory.
+This creates a file called `hagl.bmp`/`hagl.txt` into the project root directory.
 
-![image showing a sample of the image being created by the application](./example-result.jpg)
+![image showing a sample of the image being created by the application][libgd-example-screenshot]
+![image showing a sample of the textfile produced by the native-softraster application][softraster-example-screenshot]
 
 [platformio]: https://docs.platformio.org/en/latest/
+[libgd-example-screenshot]: ./screenshots/native-libgd-example.jpg
+[softraster-example-screenshot]: ./screenshots/native-softraster-example.jpg
