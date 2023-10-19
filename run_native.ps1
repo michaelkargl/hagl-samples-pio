@@ -1,7 +1,9 @@
 $Script:TargetEnvironment='native-dev'
 
-# developer obviously does development => switch default environment
-pwsh ./scripts/Set-DefaultEnv.ps1 -Environment $TargetEnvironment
+# initialize submodules in ./lib folder
+git submodule init && git submodule update
+# initialize submodules libraries in ./lib
+git submodule foreach 'git submodule init && git submodule update'
 
-./build_env.ps1 -Environment "$TargetEnvironment"
+./invoke-pio.ps1 run --environment $TargetEnvironment
 & "./.pio/build/$TargetEnvironment/program"

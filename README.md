@@ -5,14 +5,16 @@ This program will render canvas drawings into files on disk.
 
 ## Dependencies
 
-This tool is able to render drawings in 3 different formats
-
-* bpm (out of the box supported)
-* jpg (needs enabling in platformio.ini)
-* png (needs enabling in platformio.ini)
+* [PlatformIO]
 
 ## Usage
 
 ```powershell
-pwsh ./run_native.ps1 
+pwsh ./run_native.ps1
 ```
+
+This creates a file called `hagl.bmp` into the project root directory.
+
+![image showing a sample of the image being created by the application](./example-result.jpg)
+
+[platformio]: https://docs.platformio.org/en/latest/

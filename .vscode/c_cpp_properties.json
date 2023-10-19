@@ -10,11 +10,13 @@
             "includePath": [
                 "/home/kami/workspace/hello-space/libgd-canvas/include",
                 "/home/kami/workspace/hello-space/libgd-canvas/src",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/include",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/src",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/include",
-                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl_drawing_utils/includes",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl_drawing_utils/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl/hagl-submodule/include",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl/hagl-submodule/src",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd/include",
+                "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd/libgd-submodule/src",
                 ""
             ],
             "browse": {
@@ -22,11 +24,13 @@
                 "path": [
                     "/home/kami/workspace/hello-space/libgd-canvas/include",
                     "/home/kami/workspace/hello-space/libgd-canvas/src",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/include",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-hagl-hal/src",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/libgd-lib/submodule/libgd/src",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/include",
-                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl-lib/hagl-submodule/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl_drawing_utils/includes",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/hagl_drawing_utils/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl/hagl-submodule/include",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl/hagl-submodule/src",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd/include",
+                    "/home/kami/workspace/hello-space/libgd-canvas/lib/pio-hagl-hal-libgd/libgd-submodule/src",
                     ""
                 ]
             },

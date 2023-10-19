@@ -1,0 +1,11 @@
+{
+  "name": "hagl_drawing_utils",
+  "version": "0.5.0",
+  "build": {
+    "srcDir": "./src",
+    "includeDir": "./includes"
+  },
+  "dependencies": {
+    "hagl-lib": "0.5.0"
+  }
+}

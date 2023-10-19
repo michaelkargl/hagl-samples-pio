@@ -9,6 +9,9 @@
         "algorithm": "c",
         "stdlib.h": "c",
         "font5x7.h": "c",
-        "font6x9.h": "c"
+        "font6x9.h": "c",
+        "drawing_util.h": "c",
+        "stdint.h": "c",
+        "stdbool.h": "c"
     }
 }

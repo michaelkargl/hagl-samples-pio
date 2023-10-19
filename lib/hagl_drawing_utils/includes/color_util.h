@@ -1,6 +1,7 @@
 #pragma once
 #include "stdint.h"
 
+#define RGB565_BLACK 0x000000
 #define RGB565_RED_MASK 0xFF0000
 #define RGB565_GREEN_MASK 0x00FF00
 #define RGB565_BLUE_MASK 0x0000FF
@@ -71,6 +72,14 @@
     RANDOM_8BIT_COLOR,                     \
     RANDOM_8BIT_COLOR,                     \
     RANDOM_8BIT_COLOR)
+
+/**
+ * @brief initializes the color utils
+ *
+ * @param randomizer_seed without seeding, rand() would return always 
+ *                        the same string of values.
+ */
+void color_utils__initialize(unsigned int randomizer_seed);
 
 /**
  * @brief returns a random 8 bit color
