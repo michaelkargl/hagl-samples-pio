@@ -6,6 +6,7 @@ This program will render canvas drawings into files on disk.
 ## Dependencies
 
 * [PlatformIO]
+* `apt install libgd-dev`
 
 ## Usage
 
